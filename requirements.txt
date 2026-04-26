@@ -1,1 +1,12 @@
 streamlit
+openai
+langchain_community
+langsmith
+langchain
+langchain_text_splitters
+langchain_core
+langchain_openai
+langchain-opentutorial
+dotenv
+faiss-cpu
+bs4
